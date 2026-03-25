@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartão de Produto E-commerce</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="product-card">
+        <div class="logo-cart">
+            <i class='bx bx-shopping-bag'></i>
+        </div>
+
+        <div class="main-images">
+            <img id="blue" class="blue active" src="./img/tenis_azul.png" alt="Tênis Azul">
+            <img id="pink" class="pink" src="./img/rosa2.png" alt="Tênis Rosa">
+            <img id="yellow" class="yellow" src="./img/image.png" alt="Tênis Amarelo">
+        </div>
+
+        <div class="shoe-details">
+            <span class="shoe_name">Tênis de Corrida ADDER</span>
+            <p>Este tênis oferece conforto excepcional e muito estilo para suas corridas diárias e treinos intensos. Sinta a leveza a cada passo.</p>
+            <div class="stars">
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bx-star'></i>
+            </div>
+        </div>
+
+        <div class="color-price">
+            <div class="color-option">
+                <span class="color">Cores:</span>
+                <div class="circles">
+                    <span class="circle blue active" id="blue"></span>
+                    <span class="circle pink" id="pink"></span>
+                    <span class="circle yellow" id="yellow"></span>
+                </div>
+            </div>
+            <div class="price">
+                <span class="price_num">R$ 299,00</span>
+            </div>
+        </div>
+
+        <div class="button">
+            <button>Adicionar ao Carrinho</button>
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
